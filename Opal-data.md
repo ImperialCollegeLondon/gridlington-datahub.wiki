@@ -4,6 +4,14 @@ The Opal data is comes from the Opal-RT model while it is running.
 
 Opal first extracts the [[Wesim data]] and re-formats it by mapping five regions to 36 nodes using a proper ratio, and picks out 7 hours of data for running the model. The entire model will run for exactly 7 minutes, i.e., one real minute represents one hour in the simulation.
 
+## General Structure
+
+Suggest choosing a Pandas DataFrame with column names from the table below and a time index for each new row of data that comes in.
+
+Open questions:
+- What are the last few elements of the data that are not labelled in the table below?
+- Can we get the value for the time index from Opal-RT or is it arbitrary and can bet set to whatever we choose?
+
 ## [Yue's current visualisation](https://github.com/yuezhu71/IDLES_python)
 
 The code is broken up into 3 main components:
@@ -14,6 +22,8 @@ The code is broken up into 3 main components:
 The model is initialised and run in [this section of code](https://github.com/yuezhu71/IDLES_python/blob/main/BalanceMechanism/BMStart.py#L164).
 
 The mock data is sent from [this line in UDP_Client](https://github.com/yuezhu71/IDLES_python/blob/main/BalanceMechanism/UDP_Client.py#L77) and further down inside the loop every 0.5 seconds.
+
+The time index Yue uses for the visualisation is set to some time in 2035 [here](https://github.com/yuezhu71/IDLES_python/blob/main/BalanceMechanism/UDP_Server.py#L151).
 
 Every 7.5s in real world, a list of data is sent to the visualisation interface through UDP communication. That process occurs inside [this if statement](https://github.com/yuezhu71/IDLES_python/blob/main/BalanceMechanism/BMStart.py#L369), where you can see the `data1` variable is populated by getting the data by name and then sent to the streamlit-based vis tool. This list describes the list of data (note that the `data1` variable is 45 elements long with the last few elements being EV-related):
 
