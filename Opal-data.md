@@ -13,7 +13,7 @@ Open questions:
 - Can we get the value for the time index from Opal-RT or is it arbitrary and can bet set to whatever we choose?
 - Confusion about the data for `data1[5:15]` assigned from [here](https://github.com/yuezhu71/IDLES_python/blob/main/BalanceMechanism/BMStart.py#L377).
 - Issue with 0-based and 1-based indexing when comparing `data1` to the below table.
-- What is `data2` defined [here](https://github.com/yuezhu71/IDLES_python/blob/main/BalanceMechanism/BMStart.py#L426).
+- What is `data2` defined [here](https://github.com/yuezhu71/IDLES_python/blob/main/BalanceMechanism/BMStart.py#L426)?
 
 ## [Yue's current visualisation](https://github.com/yuezhu71/IDLES_python)
 
