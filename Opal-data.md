@@ -9,7 +9,7 @@ Opal first extracts the [[Wesim data]] and re-formats it by mapping five regions
 Suggest choosing a Pandas DataFrame with column names from the table below and a time index for each new row of data that comes in.
 
 Open questions:
-- What are the last few elements of `data1` that are not labelled in the table below?
+- What are the [last few elements of `data1`](https://github.com/yuezhu71/IDLES_python/blob/main/BalanceMechanism/BMStart.py#L414) (index > 41) that are not labelled in the table below?
 - Can we get the value for the time index from Opal-RT or is it arbitrary and can bet set to whatever we choose?
 - Confusion about the data for `data1[5:15]` assigned from [here](https://github.com/yuezhu71/IDLES_python/blob/main/BalanceMechanism/BMStart.py#L377).
 - Issue with 0-based and 1-based indexing when comparing `data1` to the below table.
