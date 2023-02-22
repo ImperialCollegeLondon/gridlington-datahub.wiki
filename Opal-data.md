@@ -79,3 +79,9 @@ Index | Variable | Signal Name | Operation
 `data1[5:9]` were being previously used for other results that are no longer tracked. `data1[8:9]` have been overwritten to record the data in the above table, but `data1[5:7]` still record useless data.
 
 The 'data2' variable found in `BMStart.py` is currently defunct and can be ignored.
+
+### Interaction with [[Agent model data]]
+
+There are two components to this:
+- Pulling from Jacek's FTP server ([line 252 in `BMStart.py`](https://github.com/yuezhu71/IDLES_python/blob/main/BalanceMechanism/BMStart.py#L252)). This will be replaced with the Datahub.
+- Sending a command directly to the Agents API ([line 257 in `BMStart.py`](https://github.com/yuezhu71/IDLES_python/blob/main/BalanceMechanism/BMStart.py#L257)). This component of the interaction will not go via the Datahub.
