@@ -64,5 +64,8 @@ SCO-IE | 500        | Moyle interconnector (Scotland - Northern Ireland)
 ...
 ```
 
+## Interaction with [[Opal data]]
 
-
+We are assuming the WESIM data is completely static
+- Keep a copy on the server
+- Yue's code doesn't automatically process it, so requires manual changes in the model if there is a change to the data
