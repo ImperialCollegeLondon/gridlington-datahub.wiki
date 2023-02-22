@@ -83,3 +83,40 @@ The 11 scenarios that can be specified for the `amount_ind` parameter are as fol
 - **9**: Reduce by 3.0 MW
 - **10**: Reduce by 3.5 MW
 - **11**: Reduce by 4.0 MW
+
+### Output
+
+If the `toFTP` parameter is set to `TRUE` for either a baseline or DSR API call, the data output is exported to the FTP server as a `.zip` file containing 16 separate `.csv` files (one for each data point). Each `.csv` file contains a table of data for that specific ,category.
+
+If the `toFTP` parameter is set to `FALSE`, the data is instead outputted as a `.json` file structured to contain all of the data.
+
+Below is a table detailing the different data points exported:
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40"><div align="center" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;">
+
+Content name | Format | Meaning | Notes
+-- | -- | -- | --
+DSR_Amount | Vector [13 x 1] | Permissible DSR requests (in Watt) |  
+DSR_Cost | Matrix [1440 x 13] | Associated DSR cost, for each time of day (rows) and amount (column, as per `DSR_Amount`) |  
+DSR_kWh_Cost | Vector [2 x 1] | Unit DSR cost: kWh DSR. First element is unit cost per increase in demand. Second element is unit cost per reduction in demand |  
+Activities | Matrix [1440 x 7] | Number of households engaged at each time of day (row) in specific activities (column – column number indicates activity types as in `Activity_types`). These are home-based activities. | Note that a single household can report multiple activities at the same time, meaning   individuals taking place in different activities.
+Activities_outside_home | Matrix [1440 x 7] | Number of households engaged at each time of day (row) in specific activities (column – column number indicates activity types as in Activity_types). These are non-home-based activities. | Note that a single household can report multiple activities at the same time, meaning individuals taking place in different activities.
+Activity_types | Vector [7 x 1] | Activity types, position |  
+EV_ID_Matrix | Matrix [1440 x 4329] | Matrix of some data on EVs | Not reported if `reportDetail=FALSE`
+EV_DT | Matrix [1440 x 2] | Mapping between real time of day (column 1) and index for time of day (column 2), as used in DSR |  
+EV_Locations | Matrix [1440 x 4329] | Matrix of data containing locations of EVs |  Not reported if `reportDetail=FALSE`
+EV_Battery | Matrix [1440 x 4329] | Battery state of EVs |  Not reported if `reportDetail=FALSE`
+EV_State | Matrix [1440 x 4329] | Matrix for state of the EV. Positive values mean charging (demand for electricity), negative mean consuming (travelling). 0 means idle – parked, not charging. |  
+EV_Locations | Matrix[1440x4329] | Boolean matrix indicating if certain EV is allowed to charge at certain time of day (depending on location and DSR) |  Not reported if `reportDetail=FALSE`
+Baseline_EV | Vector [1440 x 1] | Baseline demand from EV, in Watt |  
+Baseline_NonEV | Vector [1440 x 1] | Baseline demand from residential, in Watt |  
+Actual_EV | Vector [1440 x 1] | Actual demand from EV, in Watt (for Baseline, this equals `Baseline_EV`) |  
+Actual_Non_EV | Vector [1440 x 1] | Actual demand from residential, in Watt (for Baseline, this equals `Baseline_NonEV`) |  
+NAME | String | Name of the step |  Not reported if `reportDetail=FALSE`
+WARN | String | Warnings produced during the computation. | Not included if no warnings reported.
+
+</div><p class="MsoNormal" style="margin: 0cm 0cm 8pt; line-height: 15.693334px; font-size: 11pt; font-family: Calibri, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;"><span style="font-family: &quot;Calibri Light&quot;, sans-serif;"><o:p> </o:p></span></p></html>
+
