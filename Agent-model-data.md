@@ -120,3 +120,9 @@ WARN | String | Warnings produced during the computation. | Not included if no w
 
 </div><p class="MsoNormal" style="margin: 0cm 0cm 8pt; line-height: 15.693334px; font-size: 11pt; font-family: Calibri, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;"><span style="font-family: &quot;Calibri Light&quot;, sans-serif;"><o:p> </o:p></span></p></html>
 
+Workflow with [[Opal data]] model
+
+There are three steps to this:
+- Receiving an initialisation command to get the Baseline data - This may be sent by the [vis system](https://github.com/ImperialCollegeLondon/gridlington-vis) controller.
+- Receiving a DSR Request - this component of the interaction will be sent directly from the system running the Opal-RT modelhttps://github.com/ImperialCollegeLondon/gridlington-datahub/
+- Sending output data to the FTP server - This will be replaced with the DataHub.
