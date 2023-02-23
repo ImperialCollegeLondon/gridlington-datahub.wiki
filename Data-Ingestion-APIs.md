@@ -1,1 +1,1 @@
-This page will describe the APIs as they are developed and link to the documentation developed by FastAPI when it is up and running on the server.
+This page will describe the APIs used for pushing data from running models to the DataHub as they are developed and link to the documentation developed by FastAPI when it is up and running on the server.
