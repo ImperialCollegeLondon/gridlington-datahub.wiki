@@ -125,4 +125,4 @@ WARN | String | Warnings produced during the computation. | Not included if no w
 There are three steps to this:
 - Receiving an initialisation command to get the Baseline data - This may be sent by the [vis system](https://github.com/ImperialCollegeLondon/gridlington-vis) controller.
 - Receiving a DSR Request - this component of the interaction will be sent directly from the system running the Opal-RT modelhttps://github.com/ImperialCollegeLondon/gridlington-datahub/
-- Sending output data to the FTP server - This will be replaced with the DataHub.
+- Sending output data to the FTP server - This will be replaced with sending the data to the Gridington DataHub via an API request.
