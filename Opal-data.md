@@ -50,7 +50,7 @@ Index | Variable | Signal Name | Operation
 11 | Procured Storage from Intra-day Market in MW | Intra_Storage_path | *(-1)
 12 | Procured Generation from Balancing Mechanism Market in MW | BM_Gen_path
 13 | Procured Storage from Balancing Mechanism Market in MW | BM_Storage_path | *(-1)
-14 | Procured Storage from Balancing Mechanism Market in MW | BM_Demand_path | *(-1)
+14 | Procured Demand from Balancing Mechanism Market in MW | BM_Demand_path | *(-1)
 15 | Expected offshore wind generation in MW (expected) | off_wind_exp_path | *(-1)
 16 | Real offshore wind generation in MW | off_wind_real_path | *(-1)
 17 | Battery generation in GW | Bat_gen_path | /1000*(-1)
