@@ -127,7 +127,7 @@ There are three steps to this:
 - Receiving a DSR Request - this component of the interaction will be sent directly from the system running the Opal-RT modelhttps://github.com/ImperialCollegeLondon/gridlington-datahub/
 - Sending output data to the FTP server - This will be replaced with sending the data to the Gridington DataHub via an API request.
 
-Clarification from Jack:
+Clarification from Jacek:
  
 1. Receiving initialisation to get the Baseline
 2. Sending baseline output to the FTP server
