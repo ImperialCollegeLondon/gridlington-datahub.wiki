@@ -6,6 +6,8 @@ The Agent-based demand simulator produces two types of data:
 
 Currently, a lot of the actual modelling functionality is suppressed to enable second-level speed of computation. This is something they plan to modify so they can achieve the original/intended modelling capabilities while retaining the current speed of computation.
 
+The code is available [here](https://github.com/jacpaw/MEDUSA-RSE)
+
 ## Energy Demand Simulator APIs
 
 ### Baseline
