@@ -112,7 +112,7 @@ EV_DT | Matrix [1440 x 2] | Mapping between real time of day (column 1) and inde
 EV_Locations | Matrix [1440 x 4329] | Matrix of data containing locations of EVs |  Not reported if `reportDetail=FALSE`
 EV_Battery | Matrix [1440 x 4329] | Battery state of EVs |  Not reported if `reportDetail=FALSE`
 EV_State | Matrix [1440 x 4329] | Matrix for state of the EV. Positive values mean charging (demand for electricity), negative mean consuming (travelling). 0 means idle – parked, not charging. |  
-EV_Locations | Matrix[1440x4329] | Boolean matrix indicating if certain EV is allowed to charge at certain time of day (depending on location and DSR) |  Not reported if `reportDetail=FALSE`
+EV_Mask | Matrix[1440x4329] | Boolean matrix indicating if certain EV is allowed to charge at certain time of day (depending on location and DSR) |  Not reported if `reportDetail=FALSE`
 Baseline_EV | Vector [1440 x 1] | Baseline demand from EV, in Watt |  
 Baseline_NonEV | Vector [1440 x 1] | Baseline demand from residential, in Watt |  
 Actual_EV | Vector [1440 x 1] | Actual demand from EV, in Watt (for Baseline, this equals `Baseline_EV`) |  
